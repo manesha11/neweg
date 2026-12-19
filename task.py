@@ -17,5 +17,5 @@ x=df[["Hours_Studied"]]
 y=df["Marks"]
 x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.2,random_state=42)
 model.fit(x_train,y_train)
-pred = model.predict(pd.DataFrame({"Hours_Studied": [9]}))
+pred = model.predict(pd.DataFrame({"Hours_Studied": [10]}))
 print(pred)
