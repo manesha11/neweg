@@ -1,0 +1,15 @@
+
+f=open("Data.csv","w")
+f.write("Student id,Hours_Studied,Result\n")
+f.write("101,1,fail\n")
+f.write("102,2,fail\n")
+f.write("103,3,fail\n")
+f.write("104,4,pass\n")
+f.write("105,5,pass\n")
+f.write("106,6,pass\n")
+f.write("107,7,pass\n")
+f.write("108,8,pass\n")
+f.write("109,9,pass\n")
+f.write("110,10,pass\n")
+f.close()
+
